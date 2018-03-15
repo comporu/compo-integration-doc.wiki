@@ -5,7 +5,7 @@
   - [Структура папок на сервере](https://github.com/comporu/compo-integration-doc/wiki/%D0%9F%D0%B0%D0%BF%D0%BA%D0%B8) 
 
 * Типы данных
-  - [Категории номенклатуры](https://github.com/comporu/compo-integration-doc/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB)
+  - [Категории номенклатуры](https://github.com/comporu/compo-integration-doc/wiki/categories.json)
   - [Позиции SKU](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Контрагенты-холдинги](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Юр. лица](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
