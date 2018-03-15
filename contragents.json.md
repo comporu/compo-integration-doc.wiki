@@ -19,6 +19,8 @@
 * **bikBank**: БИК. **Тип**: _Строка_. 
 * **numberAccountBank**: Расчетный счет. **Тип**: _Строка_. 
 * **numberKorrAccountBank**: Корр. счет. **Тип**: _Строка_. 
+* **numberAccountBank**: Расчетный счет. **Тип**: _Строка_. 
+* **regionUID**: UID региона. **Тип**: _Строка_. **ключ**: [regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)
 
 ## Пример содержимого файла contragents.json 
 ```js
@@ -35,7 +37,8 @@
    "adressFact": "Москва г, Мира пр-кт, дом № 101В",
    "bikBank": "044585777",
    "numberAccountBank": "40702810400020070860",
-   "numberKorrAccountBank": "30101810800000000777"
+   "numberKorrAccountBank": "30101810800000000777",
+   "regionUID": "1c5bc162-2983-11de-1d86-001fc6c8d4a0"
   },
   {
    "UID": "e10e5deb-0b32-11e8-884d-00155d076d07",
@@ -48,7 +51,8 @@
    "adressFact": "129085, г.Москва, проспект Мира, дом № 101В строение 1 офис 9",
    "bikBank": "",
    "numberAccountBank": "",
-   "numberKorrAccountBank": ""
+   "numberKorrAccountBank": "",
+   "regionUID": "1c5bc162-2983-11de-1d86-001fc6c8d4a0"
   }
  ]
 }
