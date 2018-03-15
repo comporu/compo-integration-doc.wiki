@@ -12,7 +12,7 @@
   - [Юр. лица](https://github.com/comporu/compo-integration-doc/wiki/contragents.json) 
   - [Договоры](https://github.com/comporu/compo-integration-doc/wiki/contracts.json) 
   - [Организации](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)
-  - [Регионы](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
+  - [Регионы](https://github.com/comporu/compo-integration-doc/wiki/regions.json) 
   - [Филиалы](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Цены](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Списки складов](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
