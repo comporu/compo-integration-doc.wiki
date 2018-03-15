@@ -16,7 +16,7 @@
 * **password**: Пароль. **Тип**: _Строка_.
 * **email**: E-mail. **Тип**: _Строка_.
 * **activity**: Активированный пользователь. **Тип**: _Bollean_. **Значения**: _true_, _false_.
-* **manager**: Идентификатор менджера который работает с данным клиентом. **Тип**: _Строка_. **ключ**: _managers.json_
+* **manager**: Идентификатор менджера который работает с данным клиентом. **Тип**: _Строка_. **ключ**: _[managers.json](https://github.com/comporu/compo-integration-doc/wiki/managers.json)_
 
 ## Пример содержимого файла customers.json 
 ```js
