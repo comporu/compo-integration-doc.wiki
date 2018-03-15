@@ -10,13 +10,13 @@
 ## Поля файла contracts.json 
 * **contracts**: Договоры . **Тип**: _Массив объектов_.
 * **UID**: Идентификатор записи в 1С. **Тип**: _Строка_.
-* **partnerUID**: UID юр. лица. **Тип**: _Строка_. **ключ**: _contragents.json_
-* **customerUID**: UID холдинга. **Тип**: _Строка_. **ключ**: _customers.json_
+* **partnerUID**: UID юр. лица. **Тип**: _Строка_. **ключ**: _[contragents.json](https://github.com/comporu/compo-integration-doc/wiki/contragents.json)_
+* **customerUID**: UID холдинга. **Тип**: _Строка_. **ключ**: _[customers.json](https://github.com/comporu/compo-integration-doc/wiki/customers.json)_
 * **contractNumber**: Бухгалтерский номер договора. **Тип**: _Строка_.
 * **contractName**: Наименование договора. **Тип**: _Строка_. 
 * **contractDate**: Дата договора **Тип**: _Строка_. 
-* **contractTypePriceUID**: Тип цен привязанный к договору **Тип**: _Строка_. **ключ**: _prices_types.json_
-* **organizationUID**: Организация поставщика. **Тип**: _Строка_. **ключ**: _organizations.json_
+* **contractTypePriceUID**: Тип цен привязанный к договору **Тип**: _Строка_. **ключ**: _[prices_types.json](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json)_
+* **organizationUID**: Организация поставщика. **Тип**: _Строка_. **ключ**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)_
 
 
 ## Пример содержимого файла contracts.json 
