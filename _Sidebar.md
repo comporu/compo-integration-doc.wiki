@@ -9,7 +9,7 @@
   - [Позиции SKU](https://github.com/comporu/compo-integration-doc/wiki/products.json) 
   - [Список параметров](https://github.com/comporu/compo-integration-doc/wiki/params.json) 
   - [Контрагенты-холдинги](https://github.com/comporu/compo-integration-doc/wiki/customers.json) 
-  - [Юр. лица](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
+  - [Юр. лица](https://github.com/comporu/compo-integration-doc/wiki/contragents.json) 
   - [Договоры](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Регионы](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Филиалы](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
