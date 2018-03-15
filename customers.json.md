@@ -16,8 +16,7 @@
 * **password**: Пароль. **Тип**: _Строка_.
 * **email**: E-mail. **Тип**: _Строка_.
 * **activity**: Активированный пользователь. **Тип**: _Bollean_. **Значения**: _true_, _false_.
-* **categoryUser**: Идентификатор категории пользователя. **Тип**: _Строка_.
-* **manager**: Идентификатор менджера который работает с данным клиентом. **Тип**: _Строка_.
+* **manager**: Идентификатор менджера который работает с данным клиентом. **Тип**: _Строка_. **ключ**: _managers.json_
 
 ## Пример содержимого файла customers.json 
 ```js
@@ -29,7 +28,6 @@
    "password": "jsLASjda9Xlz;z1",
    "email": "test1@test.ru",
    "activity": true,
-   "categoryUser": "fc4654bd-ce9d-11e7-9fb1-00155d076d0b",
    "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2"
   },
   {
@@ -38,7 +36,6 @@
    "password": "jsLAlakjksXlz;z1",
    "email": "test2@test.ru",
    "activity": true,
-   "categoryUser": "fc4654bd-ce9d-11e7-9fb1-00155d076d0b",
    "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2"
   }
  ]
