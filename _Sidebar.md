@@ -14,7 +14,7 @@
   - [Организации](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)
   - [Регионы](https://github.com/comporu/compo-integration-doc/wiki/regions.json) 
   - [Типы цен](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json) 
-  - [Цены](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
+  - [Цены](https://github.com/comporu/compo-integration-doc/wiki/prices.json) 
   - [Списки складов](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Остатки по складам](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82) 
   - [Финансовая информация](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82)  
