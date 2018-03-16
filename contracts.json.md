@@ -15,8 +15,10 @@
 * **contractNumber**: Бухгалтерский номер договора. **Тип**: _Строка_.
 * **contractName**: Наименование договора. **Тип**: _Строка_. 
 * **contractDate**: Дата договора **Тип**: _Строка_. 
+
 * **contractTypePriceUID**: Тип цен привязанный к договору **Тип**: _Строка_. **ключ**: _[prices_types.json](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json)_
 * **organizationUID**: Организация поставщика. **Тип**: _Строка_. **ключ**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)_
+* **manager**: Идентификатор менджера который работает с данным договором. **Тип**: _Строка_. **ключ**: 
 * **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_   
 
 
@@ -33,6 +35,7 @@
    "contractDate": "2016-04-14T00:00:00",
    "contractTypePriceUID": "00000000-0000-0000-0000-000000000000",
    "organizationUID": "7c1188c6-5546-11e5-aaa9-00155d076d07",
+   "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2",
    "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   },
   {
@@ -44,11 +47,16 @@
    "contractDate": "2016-01-18T00:00:00",
    "contractTypePriceUID": "00000000-0000-0000-0000-000000000000",
    "organizationUID": "7c1188c6-5546-11e5-aaa9-00155d076d07",
+   "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2",
    "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   }
  ]
 }
 ```
+
+## Менеджеры
+В некоторых компаниях менеджеры привязаны не к договорам а к клиентам  . В этом случае поле **manager** в этой выгрузке не несет никакой информации и оно будет актуально в выгрузке холдингов - [customers.json](https://github.com/comporu/compo-integration-doc/wiki/customers.json) 
+
 ## Поле regions
 Если бизнес-процессы отталкиваются от договоров, а не от компаний или юр. лиц, и при этом есть выраженная региональность - то для обеспечения возможности работы только в определенных регионах по определенным договорам - в поле regions необходимо добавлять UIDы регионов.  
 
