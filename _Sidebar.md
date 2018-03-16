@@ -21,5 +21,5 @@
   - [Заказы](https://github.com/comporu/compo-integration-doc/wiki/orders.json)  
   - [Акты сверки](https://github.com/comporu/compo-integration-doc/wiki/acts.json)  
 * Файлы
-  - Фотографии
-  - Документы PDF
+  - [Фотографии](https://github.com/comporu/compo-integration-doc/wiki/pictures)
+  - [Документы PDF](https://github.com/comporu/compo-integration-doc/wiki/invoices)
