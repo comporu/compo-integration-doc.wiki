@@ -17,6 +17,7 @@
 * **contractDate**: Дата договора **Тип**: _Строка_. 
 * **contractTypePriceUID**: Тип цен привязанный к договору **Тип**: _Строка_. **ключ**: _[prices_types.json](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json)_
 * **organizationUID**: Организация поставщика. **Тип**: _Строка_. **ключ**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)_
+* **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_   
 
 
 ## Пример содержимого файла contracts.json 
@@ -31,7 +32,8 @@
    "contractName": "ООО СТОРКЕТ/руб/отсрочка 30 дней",
    "contractDate": "2016-04-14T00:00:00",
    "contractTypePriceUID": "00000000-0000-0000-0000-000000000000",
-   "organizationUID": "7c1188c6-5546-11e5-aaa9-00155d076d07"
+   "organizationUID": "7c1188c6-5546-11e5-aaa9-00155d076d07",
+   "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   },
   {
    "UID": "fc4654bf-ce9d-11e7-9fb1-00155d076d0b",
@@ -41,8 +43,16 @@
    "contractName": "ООО СТОРКЕТ/руб/отсрочка/14",
    "contractDate": "2016-01-18T00:00:00",
    "contractTypePriceUID": "00000000-0000-0000-0000-000000000000",
-   "organizationUID": "7c1188c6-5546-11e5-aaa9-00155d076d07"
+   "organizationUID": "7c1188c6-5546-11e5-aaa9-00155d076d07",
+   "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   }
  ]
 }
 ```
+## Поле regions
+Если бизнес-процессы отталкиваются от договоров, а не от компаний или юр. лиц, и при этом есть выраженная региональность - то для обеспечения возможности работы только в определенных регионах по определенным договорам - в поле regions необходимо добавлять UIDы регионов.  
+
+В противном случае поле можно оставлять пустым.
+Такое же поле присутствует в выгрузке юр. лиц [contragents.json](https://github.com/comporu/compo-integration-doc/wiki/contragents.json) и холдингах - [customers.json](https://github.com/comporu/compo-integration-doc/wiki/customers.json)
+
+Это нужно для обеспечения совместимости с разными типами процессов. Т.е. выбирается какой-то один тип региональности и привязки пользователей к регионам и ключи регионов добавляются в соот.-ю выгрузку. Если Юридические лица привязаны в базе 1С, значит можно добавить это поле в contragents.json](https://github.com/comporu/compo-integration-doc/wiki/contragents.json) в остальных выгрузках оставить пустым или вообще не выгружать.
