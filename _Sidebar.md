@@ -18,7 +18,7 @@
   - [Списки складов](https://github.com/comporu/compo-integration-doc/wiki/wms.json) 
   - [Остатки по складам](https://github.com/comporu/compo-integration-doc/wiki/remains.json) 
   - [Финансовая информация](https://github.com/comporu/compo-integration-doc/wiki/finances.json)  
-  - [Заказы](https://github.com/comporu/compo-integration-doc/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82)  
+  - [Заказы](https://github.com/comporu/compo-integration-doc/wiki/orders.json)  
   - Акты сверки
 * Файлы
   - Фотографии
