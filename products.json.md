@@ -36,6 +36,7 @@
    "UID": "b02c38e6-2405-11de-0e99-001fc6c8d47a",
    "code": "08314",
    "name": "Эл. плита Gorenje EC 65348 DX",
+   "picture": "b02c38c9-2405-11de-0e99-001fc6c8d47a.jpg",
    "nameFull": "Электрическая плита Gorenje EC 65348 DX",
    "artikul": "EC 65348 DX",
    "category": "fc4654ae-ce9d-11e7-9fb1-00155d076d0b",
