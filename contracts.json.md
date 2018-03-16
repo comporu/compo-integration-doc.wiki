@@ -17,7 +17,7 @@
 * **contractDate**: Дата договора **Тип**: _Строка_. 
 * **contractTypePriceUID**: Тип цен привязанный к договору **Тип**: _Строка_. **ключ**: _[prices_types.json](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json)_
 * **organizationUID**: Организация поставщика. **Тип**: _Строка_. **ключ**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)_
-* **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_   
+* **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_   
 
 
 ## Пример содержимого файла contracts.json 
