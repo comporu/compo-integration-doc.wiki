@@ -20,7 +20,7 @@
 * **numberAccountBank**: Расчетный счет. **Тип**: _Строка_. 
 * **numberKorrAccountBank**: Корр. счет. **Тип**: _Строка_. 
 * **numberAccountBank**: Расчетный счет. **Тип**: _Строка_. 
-* **regionUID**: UID региона. **Тип**: _Строка_. **ключ**: [regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)
+* **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_
 
 ## Пример содержимого файла contragents.json 
 ```js
@@ -38,7 +38,7 @@
    "bikBank": "044585777",
    "numberAccountBank": "40702810400020070860",
    "numberKorrAccountBank": "30101810800000000777",
-   "regionUID": "1c5bc162-2983-11de-1d86-001fc6c8d4a0"
+   "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   },
   {
    "UID": "e10e5deb-0b32-11e8-884d-00155d076d07",
@@ -52,9 +52,17 @@
    "bikBank": "",
    "numberAccountBank": "",
    "numberKorrAccountBank": "",
-   "regionUID": "1c5bc162-2983-11de-1d86-001fc6c8d4a0"
+   "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   }
  ]
 }
 ```
+
+## Поле regions
+Если бизнес-процессы отталкиваются от договоров, а не от компаний или юр. лиц, и при этом есть выраженная региональность - то для обеспечения возможности работы только в определенных регионах по определенным договорам - в поле regions необходимо добавлять UIDы регионов.  
+
+В противном случае поле можно оставлять пустым.
+Такое же поле присутствует в выгрузке договоров [contracts.json](https://github.com/comporu/compo-integration-doc/wiki/contracts.json) и холдингах - [customers.json](https://github.com/comporu/compo-integration-doc/wiki/customers.json)
+
+Это нужно для обеспечения совместимости с разными типами процессов. Т.е. выбирается какой-то один тип региональности и привязки пользователей к регионам и ключи регионов добавляются в соот.-ю выгрузку. Например, если договоры привязаны к регионам в базе 1С, значит можно добавить это поле в [contracts.json](https://github.com/comporu/compo-integration-doc/wiki/contracts.json) в остальных выгрузках оставить пустым или вообще не выгружать.
 
