@@ -14,7 +14,7 @@
 ## Пример содержимого файла managers.json 
 ```js
 {
- "contracts": [
+ "managers": [
   {
    "UID": "fc4654be-ce9d-11e7-9fb1-00155d076d0b",
    "managerName": "Филатов Евгений Васильевич"
