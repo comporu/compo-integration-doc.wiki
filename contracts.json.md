@@ -18,7 +18,7 @@
 
 * **contractTypePriceUID**: Тип цен привязанный к договору **Тип**: _Строка_. **ключ**: _[prices_types.json](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json)_
 * **organizationUID**: Организация поставщика. **Тип**: _Строка_. **ключ**: _[organizations.json](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)_
-* **manager**: Идентификатор менджера который работает с данным договором. **Тип**: _Строка_. **ключ**: 
+* **manager**: Идентификатор менджера который работает с данным договором. **Тип**: _Строка_. **ключ**: _[managers.json](https://github.com/comporu/compo-integration-doc/wiki/managers.json)_
 * **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_   
 
 
