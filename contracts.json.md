@@ -11,7 +11,6 @@
 * **contracts**: Договоры . **Тип**: _Массив объектов_.
 * **UID**: Идентификатор записи в 1С. **Тип**: _Строка_.
 * **partnerUID**: UID юр. лица. **Тип**: _Строка_. **ключ**: _[contragents.json](https://github.com/comporu/compo-integration-doc/wiki/contragents.json)_
-* **customerUID**: UID холдинга. **Тип**: _Строка_. **ключ**: _[customers.json](https://github.com/comporu/compo-integration-doc/wiki/customers.json)_
 * **contractNumber**: Бухгалтерский номер договора. **Тип**: _Строка_.
 * **contractName**: Наименование договора. **Тип**: _Строка_. 
 * **contractDate**: Дата договора **Тип**: _Строка_. 
@@ -29,7 +28,6 @@
   {
    "UID": "fc4654be-ce9d-11e7-9fb1-00155d076d0b",
    "partnerUID": "c2a49d06-211b-11e4-ac9f-00155d076d07",
-   "customerUID": "924b1a81-020e-11e6-ae02-00155d076d07",
    "contractNumber": "9300-К",
    "contractName": "ООО СТОРКЕТ/руб/отсрочка 30 дней",
    "contractDate": "2016-04-14T00:00:00",
@@ -41,7 +39,6 @@
   {
    "UID": "fc4654bf-ce9d-11e7-9fb1-00155d076d0b",
    "partnerUID": "45038088-2d5a-11e2-b585-00304832d397",
-   "customerUID": "f37711fd-fc95-11e5-ae02-00155d076d07",
    "contractNumber": "4460-А ",
    "contractName": "ООО СТОРКЕТ/руб/отсрочка/14",
    "contractDate": "2016-01-18T00:00:00",
