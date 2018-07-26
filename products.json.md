@@ -10,6 +10,7 @@
 * **picture**: имя файла фотографии товара. **Тип**: _Строка_.
 * **nameFull**: Наименование полное. **Тип**: _Строка_.
 * **artikul**: Артикул производителя. **Тип**: _Строка_.
+* **price**: РРЦ / МРЦ **Тип**: _число с плавающей точкой_.
 * **category**: Ключ категории товара. **Тип**: _Строка_. **ключ**: [categories.json](https://github.com/comporu/compo-integration-doc/wiki/categories.json)
 * **brand**: Производитель. **Тип**: _Строка_.
 * **params**: Параметры. **Тип**: _Массив объектов_.
@@ -25,6 +26,7 @@
    "picture": "b02c38c9-2405-11de-0e99-001fc6c8d47a.jpg",
    "nameFull": "Электрическая плита Gorenje EC 63399 DX",
    "artikul": "EC 63399 DX",
+   "price": 22000.00,
    "category": "fc4654ae-ce9d-11e7-9fb1-00155d076d0b",
    "brand": "Gorenje",
    "params": [
@@ -39,6 +41,7 @@
    "picture": "b02c38c9-2405-11de-0e99-001fc6c8d47a.jpg",
    "nameFull": "Электрическая плита Gorenje EC 65348 DX",
    "artikul": "EC 65348 DX",
+   "price": 22300.00,
    "category": "fc4654ae-ce9d-11e7-9fb1-00155d076d0b",
    "brand": "Gorenje",
     "params": [
