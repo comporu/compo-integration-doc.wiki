@@ -30,6 +30,7 @@
 ```js
 {
  "UID":"66025454-4179-4af2-9678-3e1bac797e8f",
+ "NumberB2B":"ZK0000001",
  "Number1C":"",
  "UserUID":"d98ffee2asdq-1b30-11e6ae02-00155d076d07",
  "ContractUID":"d98ffee2-1b30-11e6ae02-00155d076d07",
