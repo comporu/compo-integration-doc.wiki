@@ -27,7 +27,7 @@
    "picture": "b02c38c9-2405-11de-0e99-001fc6c8d47a.jpg",
    "pictures": [
       "b02c38c9-2405-11de-0e99-001fc6c8d47a-1.jpg",
-      "b02c38c9-2405-11de-0e99-001fc6c8d47a-2.jpg"]
+      "b02c38c9-2405-11de-0e99-001fc6c8d47a-2.jpg"
    ]
    "nameFull": "Электрическая плита Gorenje EC 63399 DX",
    "artikul": "EC 63399 DX",
@@ -44,6 +44,10 @@
    "code": "08314",
    "name": "Эл. плита Gorenje EC 65348 DX",
    "picture": "b02c38c9-2405-11de-0e99-001fc6c8d47a.jpg",
+   "pictures": [
+      "b02c38c9-2405-11de-0e99-001fc6c8d47a-1.jpg",
+      "b02c38c9-2405-11de-0e99-001fc6c8d47a-2.jpg"
+   ]
    "nameFull": "Электрическая плита Gorenje EC 65348 DX",
    "artikul": "EC 65348 DX",
    "price": 22300.00,
