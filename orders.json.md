@@ -13,6 +13,7 @@
 * **ContractUID**: Идентификатор договора.**Тип**: _Число_. **ключ**: [contracts.json](https://github.com/comporu/compo-integration-doc/wiki/contracts.json)
 * **DateTime**: Время создания договора.**Тип**: _DateTime Atom_. 
 * **State**: Статус заказа. На момент создания заказа - пустое поле. **Тип**: _строка_. 
+* **PaymentState**: Статус оплаты заказа (0 и 1 - не оплачен, 2 - оплачен). На момент создания заказа - 0 **Тип**: _число_. 
 * **DeliveryDate**: Желаемая дата отгрузки. **Тип**: _DateTime Atom_. 
 * **DeliveryMethod**: Способ доставки. **Тип**:  _строка_. 
 * **DeliveryAddress**: Адрес доставки. **Тип**:  _строка_. 
@@ -36,6 +37,7 @@
  "ContractUID":"d98ffee2-1b30-11e6ae02-00155d076d07",
  "DateTime":"2018-02-29T17:43:45",
  "State":"",
+ "PaymentState":1,
  "DeliveryDate":"2018-05-29T18:00:00",
  "DeliveryMethod":"самовывоз",
  "DeliveryAddress":"самовывоз",
