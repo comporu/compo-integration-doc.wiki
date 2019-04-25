@@ -5,7 +5,7 @@
 ## Поля файла remains.json 
 * **remains**: Остатки . **Тип**: _Массив объектов_.
 * **UIDGoods**: Идентификатор товара в 1С. **Тип**: _Строка_. **ключ**: [products.json](https://github.com/comporu/compo-integration-doc/wiki/products.json)
-* **UIDWarehouse**: Идентификатор склада в 1С. **Тип**: _Строка_.  **ключ**: [wms.json](https://github.com/comporu/compo-integration-doc/wiki/warehouses.json)
+* **UIDWarehouse**: Идентификатор склада в 1С. **Тип**: _Строка_.  **ключ**: [warehouses.json](https://github.com/comporu/compo-integration-doc/wiki/warehouses.json)
 * **rest**: Остаток. **Тип**: _Число_.
 
 ## Пример содержимого файла products.json 
