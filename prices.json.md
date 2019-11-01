@@ -8,6 +8,8 @@
 ## Поля файла prices.json 
 * **prices**: Цены . **Тип**: _Массив объектов_.
 * **UIDGoods**: Идентификатор товара в 1С. **Тип**: _Строка_. **ключ**: [products.json](https://github.com/comporu/compo-integration-doc/wiki/products.json)
+* **UIDPricesType**: Идентификатор типа цены в 1С. **Тип**: _Строка_. **ключ**: [prices_types.json](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json)
+
 * **price**: Цена. **Тип**: _Double / Money_.
 * **currency**: Валюта. **Тип**: символы. **Длина**: 3. **Стандартные значения**: RUB, EUR, USD
 
