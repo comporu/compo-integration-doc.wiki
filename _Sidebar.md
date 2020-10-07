@@ -14,6 +14,7 @@
   - [Договоры](https://github.com/comporu/compo-integration-doc/wiki/contracts.json) 
   - [Типы цен](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json) 
   - [Цены](https://github.com/comporu/compo-integration-doc/wiki/prices.json) 
+  - [Ценовые группы] (https://github.com/comporu/compo-integration-doc/wiki/price_groups.json)
   - [Списки складов](https://github.com/comporu/compo-integration-doc/wiki/warehouses.json) 
   - [Остатки по складам](https://github.com/comporu/compo-integration-doc/wiki/remains.json) 
   - [Финансовая информация](https://github.com/comporu/compo-integration-doc/wiki/finances.json)  
