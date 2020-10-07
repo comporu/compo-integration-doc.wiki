@@ -20,7 +20,8 @@
 * **password**: Пароль. **Тип**: _Строка_.
 * **email**: E-mail. **Тип**: _Строка_.
 * **activity**: Активированный пользователь. **Тип**: _Bollean_. **Значения**: _true_, _false_.
-* **manager**: Идентификатор менджера который работает с данным клиентом. **Тип**: _Строка_. **ключ**: _[managers.json](https://github.com/comporu/compo-integration-doc/wiki/managers.json)_
+* **manager**: Идентификатор менеджера который работает с данным клиентом. **Тип**: _Строка_. **ключ**: _[managers.json](https://github.com/comporu/compo-integration-doc/wiki/managers.json)_
+* **categoryUser**: Категория пользователя **Тип**: _Строка_. **ключ**: _[CategoriesUsers.json](https://github.com/comporu/compo-integration-doc/wiki/CategoriesUsers.json)_
 * **regions**: Опциональное поле. Регионы в которых по этому договору может работать клиент. **Тип**: _Массив строк_. **ключи**: _[regions.json](https://github.com/comporu/compo-integration-doc/wiki/regions.json)_   
 
 
@@ -35,6 +36,7 @@
    "email": "test1@test.ru",
    "activity": true,
    "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2",
+   "categoryUser": "c487a092-e14c-11ea-ab45-000c299f1b69"
    "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   },
   {
