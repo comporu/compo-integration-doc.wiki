@@ -36,7 +36,7 @@
    "email": "test1@test.ru",
    "activity": true,
    "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2",
-   "categoryUser": "c487a092-e14c-11ea-ab45-000c299f1b69"
+   "categoryUser": "c487a092-e14c-11ea-ab45-000c299f1b69",
    "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   },
   {
@@ -46,6 +46,7 @@
    "email": "test2@test.ru",
    "activity": true,
    "manager": "451ccb3e-3e0f-11dc-aef8-a513bc5e7dc2",
+   "categoryUser": "c487a092-e14c-11ea-ab45-000c299f1b69",
    "regions": ["33212-5546-11e5-aaa9-00155d076d07", "3222-5546-11e5-aaa9-00155d076d07"]
   }
  ]
