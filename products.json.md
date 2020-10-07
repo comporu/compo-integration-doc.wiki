@@ -14,6 +14,8 @@
 * **price**: РРЦ / МРЦ **Тип**: _Double / Money_.
 * **category**: Ключ категории товара. **Тип**: _Строка_. **ключ**: [categories.json](https://github.com/comporu/compo-integration-doc/wiki/categories.json)
 * **brand**: Производитель. **Тип**: _Строка_.
+* **price_group**: Ценовая группа. **Тип**: _Строка_. **ключ**: [price_groups.json](https://github.com/comporu/compo-integration-doc/wiki/price_groups.json)
+* **Unit**: Ед. измерения. **Тип**: _Строка_.
 * **params**: Параметры. **Тип**: _Массив объектов_.
 
 ## Пример содержимого файла products.json 
@@ -34,9 +36,11 @@
    "price": 22000.00,
    "category": "fc4654ae-ce9d-11e7-9fb1-00155d076d0b",
    "brand": "Gorenje",
+   "price_group": "b49127d6-752b-11df-b338-0011955cba6b",
+   "Unit": "шт.",
    "params": [
-       {"name":"Цвет","value":"Белый"},
-       {"name":"Количество конфорок","value":"4"}
+       {"name":"Цвет","value":"Белый", "isfilter": 1, "type": "string" },
+       {"name":"Количество конфорок","value":"4", "isfilter": 1, "type": "string"}
      ]
   },
   {
@@ -53,9 +57,11 @@
    "price": 22300.00,
    "category": "fc4654ae-ce9d-11e7-9fb1-00155d076d0b",
    "brand": "Gorenje",
+   "price_group": "b49127d6-752b-11df-b338-0011955cba6b",
+   "Unit": "шт.",
     "params": [
-        {"name":"Цвет","value":"Черный"},
-        {"name":"Количество конфорок","value":"3"}
+        {"name":"Цвет","value":"Черный", "isfilter": 1, "type": "string"},
+        {"name":"Количество конфорок","value":"3", "isfilter": 1, "type": "string"}
      ]
    }
   ]
