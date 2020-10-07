@@ -12,8 +12,6 @@
   - [Менеджеры](https://github.com/comporu/compo-integration-doc/wiki/managers.json) 
   - [Юр. лица](https://github.com/comporu/compo-integration-doc/wiki/contragents.json) 
   - [Договоры](https://github.com/comporu/compo-integration-doc/wiki/contracts.json) 
-  - [Организации](https://github.com/comporu/compo-integration-doc/wiki/organizations.json)
-  - [Регионы](https://github.com/comporu/compo-integration-doc/wiki/regions.json) 
   - [Типы цен](https://github.com/comporu/compo-integration-doc/wiki/prices_types.json) 
   - [Цены](https://github.com/comporu/compo-integration-doc/wiki/prices.json) 
   - [Списки складов](https://github.com/comporu/compo-integration-doc/wiki/warehouses.json) 
@@ -23,4 +21,4 @@
   - [Акты сверки](https://github.com/comporu/compo-integration-doc/wiki/acts.json)  
 * Файлы
   - [Фотографии](https://github.com/comporu/compo-integration-doc/wiki/pictures)
-  - [Документы PDF](https://github.com/comporu/compo-integration-doc/wiki/invoices)
+  - [Документы](https://github.com/comporu/compo-integration-doc/wiki/invoices)
