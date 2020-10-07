@@ -7,7 +7,6 @@
 * Типы данных
   - [Категории номенклатуры](https://github.com/comporu/compo-integration-doc/wiki/categories.json)
   - [Позиции SKU](https://github.com/comporu/compo-integration-doc/wiki/products.json) 
-  - [Список параметров](https://github.com/comporu/compo-integration-doc/wiki/params.json) 
   - [Контрагенты-холдинги](https://github.com/comporu/compo-integration-doc/wiki/customers.json) 
   - [Сегменты](https://github.com/comporu/compo-integration-doc/wiki/segments.json) 
   - [Менеджеры](https://github.com/comporu/compo-integration-doc/wiki/managers.json) 
