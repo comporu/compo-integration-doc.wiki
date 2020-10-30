@@ -11,7 +11,7 @@
 * **Partners**: Массив идентификаторов контрагентов **Тип**: _Массив_. 
 * **UIDPartners**: Идентификатор контрагента в 1С **Тип**: _Строка_. **ключ**: _[contragents.json](https://github.com/comporu/compo-integration-doc/wiki/contragents.json)_
 
-## Пример содержимого файла managers.json 
+## Пример содержимого файла segments.json 
 ```js
 {
  "segments": [
