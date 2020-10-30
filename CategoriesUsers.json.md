@@ -20,7 +20,7 @@
 * **warehouse**: Идентификатор записи склада в 1С **Тип**: _Массив_.  **ключ**: _[warehouses.json](https://github.com/comporu/compo-integration-doc/wiki/warehouses.json)_
 
 
-## Пример содержимого файла managers.json 
+## Пример содержимого файла CategoriesUsers.json 
 ```js
 {
  "CategoriesUsers": [
